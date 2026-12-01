@@ -1,0 +1,113 @@
+{
+  "audited_commits": {
+    "plantvillage": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+    "plantdoc": "5467f6012d78d1c446145d5f582da6096f852ae8",
+    "leafmaps": "97664b03183427f3190489764e5f1c2929cd25ac"
+  },
+  "counts": {
+    "plantvillage_raw": 17080,
+    "plantvillage_removed": 14,
+    "plantvillage_retained": 17066,
+    "plantdoc_raw": 966,
+    "plantdoc_removed": 98,
+    "plantdoc_retained": 868,
+    "plantdoc_test_raw": 85,
+    "plantdoc_test_retained": 71
+  },
+  "plantvillage_duplicates": {
+    "images": 17080,
+    "unreadable": 0,
+    "exact_groups": 14,
+    "exact_images": 28,
+    "exact_extra_copies": 14,
+    "exact_groups_by_class": {
+      "Tomato___Late_blight": 8,
+      "Tomato___healthy": 6
+    },
+    "phash_pairs": 61,
+    "phash_distances": {
+      "0": 14,
+      "2": 7,
+      "4": 40
+    },
+    "review": {
+      "distinct_leaves": 8,
+      "same_leaf_visual_match": 30,
+      "byte_identical": 14,
+      "possible_same_leaf_grouped_conservatively": 9
+    },
+    "cross_class_pairs": 1,
+    "pairs_by_class": {
+      "Potato___Early_blight": 2,
+      "Potato___Late_blight": 1,
+      "Tomato___Bacterial_spot": 6,
+      "Tomato___Late_blight": 9,
+      "Tomato___Leaf_Mold": 1,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 28,
+      "Tomato___Tomato_mosaic_virus": 1,
+      "Tomato___healthy": 13
+    },
+    "retained": 17066
+  },
+  "leaf_grouping": {
+    "rows": 17080,
+    "basis": {
+      "published_leaf_map": 11735,
+      "published_map_conflicted_copy_name_match": 1,
+      "capture_series_only": 4304,
+      "filename_leaf_series_number": 1038,
+      "unknown_provenance": 2
+    },
+    "actions": {
+      "retain": 17066,
+      "exclude_exact_duplicate": 14
+    },
+    "unique_split_groups": 3362,
+    "class_scoped_split_groups": 3364,
+    "split_ids_reused_across_classes": [
+      "filename:gh_hl:170",
+      "filename:gh_hl:173"
+    ],
+    "leaf_ids": 3466,
+    "without_leaf_id": 4306,
+    "mosaic_images": 373,
+    "mosaic_split_groups": 1,
+    "reviewed_same_leaf_pairs": 39,
+    "reviewed_same_leaf_pairs_by_group_basis": {
+      "published": 2,
+      "capture": 30,
+      "filename": 7
+    },
+    "largest_split_group_with_reviewed_pair": 2619
+  },
+  "plantdoc_cleaning": {
+    "images": 966,
+    "test_raw": 85,
+    "pairs": 49,
+    "pair_distances": {
+      "0": 42,
+      "2": 5,
+      "4": 2
+    },
+    "groups": 45,
+    "duplicate_rows": 92,
+    "duplicate_excluded": 73,
+    "groups_with_keep": 18,
+    "groups_without_keep": 27,
+    "nonphotos": 25,
+    "excluded_total": 98,
+    "retained": 868,
+    "retained_train": 797,
+    "retained_test": 71,
+    "log_rows": 117,
+    "log_unique_images": 116
+  },
+  "files": {
+    "dataset_overview": "data/processed/01_dataset_overview.csv",
+    "plantvillage_exclusions": "data/processed/02_plantvillage_exclusions.csv",
+    "plantvillage_leaf_groups": "data/processed/03_plantvillage_leaf_groups.csv",
+    "plantdoc_review": "data/processed/04_plantdoc_review.csv",
+    "plantdoc_manifest": "data/processed/04_plantdoc_clean_manifest.csv",
+    "class_mapping": "data/processed/05_class_mapping.csv"
+  }
+}

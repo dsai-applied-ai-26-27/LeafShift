@@ -1,2 +1,40 @@
-main source:: https://www.kaggle.com/datasets/emmarex/plantdisease
-holdout test: https://github.com/pratikkayal/PlantDoc-Dataset
+Data sources (images are not stored in this repository)
+
+Primary dataset - training and in-domain evaluation: PlantVillage, original release
+https://github.com/spMohanty/PlantVillage-Dataset
+Audited commit: 7f7ecc7e1eaca78107e3affe7cb5abd9427e139a
+Folders used: raw/color (10 tomato and potato classes). raw/segmented is planned for the
+colour-versus-segmented comparison.
+License: CC BY-SA 3.0, declared in README_HF.md (the dataset card of the official
+Hugging Face mirror mohanty/PlantVillage). The repository itself has no LICENSE file.
+Dataset paper: Hughes and Salathe (2015), https://arxiv.org/abs/1511.08060
+Benchmark paper: Mohanty, Hughes and Salathe (2016), https://doi.org/10.3389/fpls.2016.01419
+
+Published leaf maps for grouped splitting
+https://github.com/salathegroup/plantvillage_deeplearning_paper_dataset
+Audited commit: 97664b03183427f3190489764e5f1c2929cd25ac
+Folder used: leaf_grouping/filtered_leafmaps
+
+External test set: PlantDoc
+https://github.com/pratikkayal/PlantDoc-Dataset
+Audited commit: 5467f6012d78d1c446145d5f582da6096f852ae8
+License: CC BY 4.0 (LICENSE.txt of that repository)
+Paper: Singh et al. (2020), https://doi.org/10.1145/3371158.3371196
+
+Backup dataset: Tomato leaf diseases, Mendeley Data, version 1
+https://data.mendeley.com/datasets/93h9p62kg4/1
+License: CC BY 4.0
+Version 1 archive SHA-256:
+9d45c4063f796ce85afe312028c40ea9f2f5efc5f14fd33c52d5bbaee430c2cf
+
+Not used: the Kaggle copies emmarex/plantdisease (license "Unknown") and
+nirmalsankalana/plantdoc-dataset. The Kaggle PlantVillage subset holds 3,208
+tomato yellow leaf curl virus images instead of the 5,357 in the original
+release, so it cannot reproduce the counts in the handout. The Kaggle PlantDoc
+copy renames files and cannot be mapped to the reviewed manifest.
+
+PlantDoc on Windows
+Some upstream file names contain '?', which Windows does not allow. Clone with
+--no-checkout and run src/00_fix_plantdoc.py. The script reads the blobs through
+git cat-file and writes them under the numbered names recorded in the
+windows_path column of data/processed/04_plantdoc_clean_manifest.csv.

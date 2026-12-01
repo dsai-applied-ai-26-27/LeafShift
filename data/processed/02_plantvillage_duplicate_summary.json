@@ -1,0 +1,35 @@
+{
+  "images": 17080,
+  "unreadable": 0,
+  "exact_groups": 14,
+  "exact_images": 28,
+  "exact_extra_copies": 14,
+  "exact_groups_by_class": {
+    "Tomato___Late_blight": 8,
+    "Tomato___healthy": 6
+  },
+  "phash_pairs": 61,
+  "phash_distances": {
+    "0": 14,
+    "2": 7,
+    "4": 40
+  },
+  "review": {
+    "distinct_leaves": 8,
+    "same_leaf_visual_match": 30,
+    "byte_identical": 14,
+    "possible_same_leaf_grouped_conservatively": 9
+  },
+  "cross_class_pairs": 1,
+  "pairs_by_class": {
+    "Potato___Early_blight": 2,
+    "Potato___Late_blight": 1,
+    "Tomato___Bacterial_spot": 6,
+    "Tomato___Late_blight": 9,
+    "Tomato___Leaf_Mold": 1,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 28,
+    "Tomato___Tomato_mosaic_virus": 1,
+    "Tomato___healthy": 13
+  },
+  "retained": 17066
+}

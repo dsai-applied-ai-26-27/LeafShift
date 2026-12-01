@@ -1,17 +1,101 @@
-# LeafShift - Leaf Disease Detection
+<div align="center">
 
-## Problem Statement
-For small vegetable growers in Bosnia and Herzegovina and the advisers who support them, we will use photos of tomato and potato leaves taken in uncontrolled conditions to support early recognition of common leaf diseases by producing one of 9 disease classes with a confidence score and an "uncertain - consult an agronomist" fallback. We will compare the proposed AI approach, an ImageNet-pretrained CNN fine-tuned on lab images (PlantVillage), with a majority-class baseline and a HOG + colour histogram linear SVM, and evaluate it using macro-F1 on uncontrolled photos (PlantDoc) together with the lab-to-field gap, subject to the domain shift between lab and uncontrolled images, label noise in the test data, and the risk that a wrong prediction leads to a wrong treatment.
+![LeafShift banner](assets/leafshift_banner.png)
 
-**Team Members:**
-- Emin Hadziabdic - Data and Evaluation lead
-- Armin Memisevic -  ML and prototyping lead
-- Muhammed Pasic - Problem and Project Lead
+# LeafShift
 
-## Licenses and attribution
+**Tomato and potato leaf disease recognition from a leaf photo.**
+
+Python • Jupyter • Reproducible data pipeline
+
+![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Status](https://img.shields.io/badge/Status-Finished-2f6b3c)
+
+</div>
+
+---
+
+## 🔍 Overview
+
+LeafShift takes a photo of a tomato or potato leaf and names the disease. It covers ten classes, eight for tomato and two for potato. Every answer comes with a confidence score. If the model is not sure, it says "uncertain, ask an agronomist". It does not give treatment advice.
+
+The model learns from PlantVillage, a set of clean lab photos, and is tested on PlantDoc, a set of photos taken in the field. That gap is the main question of the project: a model can look strong on lab photos and still fail on real field photos.
+
+We compare three models: one that always picks the most common class, one that uses simple colour and shape features, and a neural network that starts from a model already trained on other images. All three are scored with macro-F1, and we report the drop from lab photos to field photos. This repository holds the data checks, the cleaned lists and the notebooks.
+
+## 📋 Table of Contents
+
+- [Overview](#-overview)
+- [Datasets](#-datasets)
+- [Data quality](#-data-quality)
+- [Results](#-results)
+- [Team](#-team)
+- [License](#-license)
+
+---
+
+## 📦 Datasets
+
+Both sets come from their original GitHub pages, not from Kaggle copies. The exact versions are written in [`data/source.txt`](data/source.txt), and the scripts check them.
+
+| Class | PlantVillage raw | PlantVillage kept | PlantDoc raw | PlantDoc kept |
+|---|---:|---:|---:|---:|
+| Tomato healthy | 1,591 | 1,585 | 63 | 62 |
+| Tomato bacterial spot | 2,127 | 2,127 | 110 | 101 |
+| Tomato early blight | 1,000 | 1,000 | 88 | 73 |
+| Tomato late blight | 1,909 | 1,901 | 111 | 100 |
+| Tomato leaf mold | 952 | 952 | 91 | 87 |
+| Tomato Septoria leaf spot | 1,771 | 1,771 | 151 | 132 |
+| Tomato mosaic virus | 373 | 373 | 54 | 52 |
+| Tomato yellow leaf curl virus | 5,357 | 5,357 | 76 | 68 |
+| Potato early blight | 1,000 | 1,000 | 117 | 101 |
+| Potato late blight | 1,000 | 1,000 | 105 | 92 |
+| **Total** | **17,080** | **17,066** | **966** | **868** |
+
+The official PlantDoc test folder has 85 photos before cleaning and 71 after. We keep it closed and use it only for the final score. We also compare colour photos with photos that have the background removed. Both versions get a score. We never pick one because it did better on PlantDoc.
+
+## 🧹 Data quality
+
+**PlantVillage**
+
+- We found 14 groups of exactly the same photo (28 photos: 8 in tomato late blight and 6 in tomato healthy). We kept one photo from each group and removed the other 14, leaving 17,066 photos.
+- We checked 61 pairs of very similar photos by eye: 14 were the same file, 30 showed the same leaf, 9 may have shown the same leaf, and 8 were different leaves. The one pair with two different labels was kept apart.
+- Photos of the same leaf stay in the same group, so a leaf never appears on both sides of the split. The list has 3,362 groups, or 3,364 counts when a group is used in two classes.
+- Published leaf maps name 11,735 photos, plus one photo after a name change. Another 1,038 have a leaf number in the file name, 4,304 share a photo series, and 2 have no clear source.
+- All 373 mosaic virus photos are in one group, so the class stays in training. It has no fair lab score. We show the gap for every other class and say that mosaic virus has no lab score.
+
+**PlantDoc**
+
+- 49 pairs of similar photos formed 45 groups. We removed 73 photos.
+- We removed 25 photos that are not field photos: slides, title cards, a figure grid and a drawing. This leaves 868 photos, 797 outside the official test folder and 71 inside it.
+- One photo was in both lists, so we removed it once.
+- Six more pairs may be the same photo. We left them in the 868 and listed them as open work.
+
+The full decisions are in the CSV files in [`data/processed/`](data/processed/). The reasons are in the [class mapping](docs/raw/01_class_mapping.md) and the [project notes](docs/raw/07_week7_feedback_response.md).
+
+## 📊 Results
+
+| Measure | PlantVillage | PlantDoc |
+|---|---:|---:|
+| Photos in the ten classes | 17,080 | 966 |
+| Removed by cleaning | 14 exact copies | 98 (73 copies and 25 non-photos) |
+| Kept | **17,066** | **868** |
+| Official test folder | not used | 85 raw, **71** kept |
+
+The final set has 17,066 lab photos and 868 field photos. The closed test uses 71 photos. All three models are scored with macro-F1, and we show how far the score drops on field photos. We do not use the test labels to pick a model or a setting. Six possible duplicate pairs stay in the set and are listed as open work.
+
+## 👥 Team
+
+- **Emin Hadziabdic**, Data and Evaluation lead
+- **Armin Memisevic**, ML and Prototyping lead
+- **Muhammed Pasic**, Problem and Project lead
+
+## 📄 License
 
 - **Code:** MIT, see [LICENSE](LICENSE).
-- **PlantVillage:** images from the PlantVillage dataset by Mohanty, Hughes and Salathé (2016). The Kaggle copy used here (`emmarex/plantdisease`) carries no license statement ("Unknown"); the official mirror `mohanty/PlantVillage` declares **CC BY-SA 3.0**, which is the license recorded in `docs/notes/03_plantvillage_data_card.md`. Attribution and ShareAlike apply to the images, not to this code.
-- **PlantDoc:** images from PlantDoc by Singh et al. (2020), **CC BY 4.0**, as stated on the Kaggle copy (`nirmalsankalana/plantdoc-dataset`) and in the original repository.
-- **No image redistribution:** `data/raw/` is excluded from version control, so this repository does not redistribute either dataset. The tables in `data/processed/` contain file paths, hashes and counts, not image content.
-- **Citation:** Mohanty, Hughes and Salathé (2016), https://doi.org/10.3389/fpls.2016.01419; Singh et al. (2020), https://doi.org/10.1145/3371158.3371196.
+- **PlantVillage:** https://github.com/spMohanty/PlantVillage-Dataset. The GitHub page has no LICENSE file, but its dataset card (`README_HF.md`) says **CC BY-SA 3.0**. Dataset paper: Hughes and Salathé (2015), https://arxiv.org/abs/1511.08060. Benchmark paper: Mohanty, Hughes and Salathé (2016), https://doi.org/10.3389/fpls.2016.01419.
+- **PlantDoc:** https://github.com/pratikkayal/PlantDoc-Dataset, **CC BY 4.0** (`LICENSE.txt`). Paper: Singh et al. (2020), https://doi.org/10.1145/3371158.3371196.
+- **Backup:** Tomato leaf diseases, Mendeley Data, version 1, https://data.mendeley.com/datasets/93h9p62kg4/1, **CC BY 4.0**.
+- **Photos:** the dataset folders are not in this repository. We keep paths, hashes, counts and decisions, not the images.

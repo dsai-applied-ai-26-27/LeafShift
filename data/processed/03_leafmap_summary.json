@@ -1,0 +1,31 @@
+{
+  "rows": 17080,
+  "basis": {
+    "published_leaf_map": 11735,
+    "published_map_conflicted_copy_name_match": 1,
+    "capture_series_only": 4304,
+    "filename_leaf_series_number": 1038,
+    "unknown_provenance": 2
+  },
+  "actions": {
+    "retain": 17066,
+    "exclude_exact_duplicate": 14
+  },
+  "unique_split_groups": 3362,
+  "class_scoped_split_groups": 3364,
+  "split_ids_reused_across_classes": [
+    "filename:gh_hl:170",
+    "filename:gh_hl:173"
+  ],
+  "leaf_ids": 3466,
+  "without_leaf_id": 4306,
+  "mosaic_images": 373,
+  "mosaic_split_groups": 1,
+  "reviewed_same_leaf_pairs": 39,
+  "reviewed_same_leaf_pairs_by_group_basis": {
+    "published": 2,
+    "capture": 30,
+    "filename": 7
+  },
+  "largest_split_group_with_reviewed_pair": 2619
+}

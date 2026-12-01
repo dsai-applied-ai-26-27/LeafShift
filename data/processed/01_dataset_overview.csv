@@ -1,0 +1,66 @@
+﻿dataset,split,class_folder,shared_class,images,unreadable,min_width,median_width,max_width,min_height,median_height,max_height,under_224
+PlantVillage,color,Tomato___healthy,Tomato healthy,1591,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Bacterial_spot,Tomato bacterial spot,2127,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Early_blight,Tomato early blight,1000,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Late_blight,Tomato late blight,1909,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Leaf_Mold,Tomato leaf mold,952,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Septoria_leaf_spot,Tomato Septoria leaf spot,1771,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Tomato_mosaic_virus,Tomato mosaic virus,373,0,256,256,256,256,256,256,0
+PlantVillage,color,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato yellow leaf curl virus,5357,0,256,256,256,256,256,256,0
+PlantVillage,color,Potato___Early_blight,Potato early blight,1000,0,256,256,256,256,256,256,0
+PlantVillage,color,Potato___Late_blight,Potato late blight,1000,0,256,256,256,256,256,256,0
+PlantDoc,train,Apple Scab Leaf,,83,0,119,612,5184,150,459,5184,11
+PlantDoc,train,Apple leaf,,82,0,400,927.5,4272,300,782.5,4288,0
+PlantDoc,train,Apple rust leaf,,79,0,200,736,5312,150,600,4016,5
+PlantDoc,train,Bell_pepper leaf,,53,0,230,800,3264,281,756,3888,0
+PlantDoc,train,Bell_pepper leaf spot,,62,0,202,800,3366,180,629.5,4000,4
+PlantDoc,train,Blueberry leaf,,106,0,347,1200,5616,300,957,3744,0
+PlantDoc,train,Cherry leaf,,47,0,350,1056,5184,300,1024,3456,0
+PlantDoc,train,Corn Gray leaf spot,,64,0,200,524,5184,191,394,3456,3
+PlantDoc,train,Corn leaf blight,,180,0,194,640,4608,185,511.5,3456,8
+PlantDoc,train,Corn rust leaf,,106,0,300,769,4032,200,650,4272,3
+PlantDoc,train,Peach leaf,,103,0,375,1200,5472,363,1033,3648,0
+PlantDoc,train,Potato leaf early blight,Potato early blight,109,0,225,675,4000,197,510,3000,1
+PlantDoc,train,Potato leaf late blight,Potato late blight,97,0,250,802,5760,195,559,3840,3
+PlantDoc,train,Raspberry leaf,,112,0,400,1200,3872,333,1016,3264,0
+PlantDoc,train,Soyabean leaf,,57,0,396,960,5184,329,680,4320,0
+PlantDoc,train,Squash Powdery mildew leaf,,124,0,189,800,4320,225,640,4000,1
+PlantDoc,train,Strawberry leaf,,88,0,450,1080,5184,335,955,3456,0
+PlantDoc,train,Tomato Early blight leaf,Tomato early blight,79,0,150,567,3872,150,450,2592,5
+PlantDoc,train,Tomato Septoria leaf spot,Tomato Septoria leaf spot,140,0,143,600,3872,137,519.5,3264,15
+PlantDoc,train,Tomato leaf,Tomato healthy,55,0,401,1200,4000,273,1125,3780,0
+PlantDoc,train,Tomato leaf bacterial spot,Tomato bacterial spot,101,0,150,600,4000,150,480,3000,10
+PlantDoc,train,Tomato leaf late blight,Tomato late blight,101,0,225,900,4416,154,675,3370,1
+PlantDoc,train,Tomato leaf mosaic virus,Tomato mosaic virus,44,0,150,388,3648,138,320,2736,9
+PlantDoc,train,Tomato leaf yellow virus,Tomato yellow leaf curl virus,70,0,115,638,4320,159,516,3405,6
+PlantDoc,train,Tomato mold leaf,Tomato leaf mold,85,0,115,800,6000,85,605,6000,9
+PlantDoc,train,Tomato two spotted spider mites leaf,,2,0,960,960,960,720,720,720,0
+PlantDoc,train,grape leaf,,57,0,400,1300,5456,408,1080,3632,0
+PlantDoc,train,grape leaf black rot,,56,0,150,800,4160,150,600,3120,3
+PlantDoc,test,Apple Scab Leaf,,10,0,115,493,900,85,383.5,692,1
+PlantDoc,test,Apple leaf,,9,0,800,1300,3840,594,1174,5312,0
+PlantDoc,test,Apple rust leaf,,10,0,155,537.5,5312,188,415.5,2988,2
+PlantDoc,test,Bell_pepper leaf,,8,0,300,720,2147,400,600,1432,0
+PlantDoc,test,Bell_pepper leaf spot,,9,0,221,638,2448,166,479,3264,2
+PlantDoc,test,Blueberry leaf,,11,0,335,1012,1846,320,1148,2160,0
+PlantDoc,test,Cherry leaf,,10,0,751,1056,2000,972,1260,3008,0
+PlantDoc,test,Corn Gray leaf spot,,4,0,350,450,3264,230,349,2448,0
+PlantDoc,test,Corn leaf blight,,12,0,188,817.5,3456,200,536.5,5184,2
+PlantDoc,test,Corn rust leaf,,10,0,185,432,3264,252,406,2448,1
+PlantDoc,test,Peach leaf,,9,0,500,1056,1500,500,1000,1600,0
+PlantDoc,test,Potato leaf early blight,Potato early blight,8,0,230,1162,2848,150,862,2136,1
+PlantDoc,test,Potato leaf late blight,Potato late blight,8,0,333,495,640,233,455,800,0
+PlantDoc,test,Raspberry leaf,,7,0,985,1101,1200,768,1024,1392,0
+PlantDoc,test,Soyabean leaf,,8,0,317,851,4048,280,773,3040,0
+PlantDoc,test,Squash Powdery mildew leaf,,6,0,432,546,4000,320,486,3000,0
+PlantDoc,test,Strawberry leaf,,8,0,800,1300,1300,571,1165,1390,0
+PlantDoc,test,Tomato Early blight leaf,Tomato early blight,9,0,150,638,2592,150,479,2272,1
+PlantDoc,test,Tomato Septoria leaf spot,Tomato Septoria leaf spot,11,0,367,534,6000,290,640,4000,0
+PlantDoc,test,Tomato leaf,Tomato healthy,8,0,563,1600,2144,462,1200,2143,0
+PlantDoc,test,Tomato leaf bacterial spot,Tomato bacterial spot,9,0,258,500,1226,230,300,817,0
+PlantDoc,test,Tomato leaf late blight,Tomato late blight,10,0,350,515,4000,255,491,3000,0
+PlantDoc,test,Tomato leaf mosaic virus,Tomato mosaic virus,10,0,130,903.5,3648,69,640,2736,1
+PlantDoc,test,Tomato leaf yellow virus,Tomato yellow leaf curl virus,6,0,320,703,1024,200,420.5,1024,1
+PlantDoc,test,Tomato mold leaf,Tomato leaf mold,6,0,252,625,1024,137,426.5,768,2
+PlantDoc,test,grape leaf,,12,0,470,1024,2560,612,906,2048,0
+PlantDoc,test,grape leaf black rot,,8,0,350,737,1600,263,720,1200,0

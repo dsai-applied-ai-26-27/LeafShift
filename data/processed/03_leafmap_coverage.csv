@@ -1,0 +1,11 @@
+﻿class_folder,shared_class,images,published,renamed_match,filename_series,capture_series,unknown,leaf_ids,split_groups,without_leaf_id,excluded_exact_duplicate
+Tomato___healthy,Tomato healthy,1591,999,0,590,0,2,610,611,2,6
+Tomato___Bacterial_spot,Tomato bacterial spot,2127,2127,0,0,0,0,532,532,0,0
+Tomato___Early_blight,Tomato early blight,1000,999,1,0,0,0,250,250,0,0
+Tomato___Late_blight,Tomato late blight,1909,920,0,448,541,0,403,294,541,8
+Tomato___Leaf_Mold,Tomato leaf mold,952,952,0,0,0,0,238,238,0,0
+Tomato___Septoria_leaf_spot,Tomato Septoria leaf spot,1771,1000,0,0,771,0,250,252,771,0
+Tomato___Tomato_mosaic_virus,Tomato mosaic virus,373,0,0,0,373,0,0,1,373,0
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato yellow leaf curl virus,5357,2738,0,0,2619,0,685,686,2619,0
+Potato___Early_blight,Potato early blight,1000,1000,0,0,0,0,250,250,0,0
+Potato___Late_blight,Potato late blight,1000,1000,0,0,0,0,250,250,0,0

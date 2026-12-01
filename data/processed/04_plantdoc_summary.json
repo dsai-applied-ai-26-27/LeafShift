@@ -1,0 +1,22 @@
+{
+  "images": 966,
+  "test_raw": 85,
+  "pairs": 49,
+  "pair_distances": {
+    "0": 42,
+    "2": 5,
+    "4": 2
+  },
+  "groups": 45,
+  "duplicate_rows": 92,
+  "duplicate_excluded": 73,
+  "groups_with_keep": 18,
+  "groups_without_keep": 27,
+  "nonphotos": 25,
+  "excluded_total": 98,
+  "retained": 868,
+  "retained_train": 797,
+  "retained_test": 71,
+  "log_rows": 117,
+  "log_unique_images": 116
+}
