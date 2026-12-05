@@ -1,0 +1,51 @@
+review_id,file,original_path,windows_path,class_folder
+LR-001,LR-001.jpg,train/Potato leaf late blight/phytophthora-infestans-potato-blight-first-foliar-symptoms-on-solanum-EJKRCK.jpg,train/Potato leaf late blight/1389.jpg,Potato leaf late blight
+LR-002,LR-002.jpg,train/Tomato Septoria leaf spot/140714+%2811%29.JPG.jpg,train/Tomato Septoria leaf spot/1869.jpg,Tomato Septoria leaf spot
+LR-003,LR-003.jpg,train/Tomato mold leaf/dscn6690.jpg,train/Tomato mold leaf/2423.jpg,Tomato mold leaf
+LR-004,LR-004.jpg,train/Tomato leaf/flies.jpg,train/Tomato leaf/2354.jpg,Tomato leaf
+LR-005,LR-005.jpg,train/Potato leaf early blight/87A_Pot_Early.jpg,train/Potato leaf early blight/1227.jpg,Potato leaf early blight
+LR-006,LR-006.jpg,train/Tomato leaf yellow virus/14456.img.jpg,train/Tomato leaf yellow virus/2256.jpg,Tomato leaf yellow virus
+LR-007,LR-007.jpg,test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg,test/Tomato mold leaf/0211.jpg,Tomato mold leaf
+LR-008,LR-008.jpg,train/Tomato leaf mosaic virus/4b0bfd_df5a85f728c74cecbe908a24feadab02.jpg,train/Tomato leaf mosaic virus/2212.jpg,Tomato leaf mosaic virus
+LR-009,LR-009.jpg,train/Potato leaf late blight/potatolb_symptoms_meg-cornell_300x225.jpg,train/Potato leaf late blight/1405.jpg,Potato leaf late blight
+LR-010,LR-010.jpg,train/Tomato leaf late blight/tomato_late-blight_01_zoom.jpg,train/Tomato leaf late blight/2206.jpg,Tomato leaf late blight
+LR-011,LR-011.jpg,test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg,test/Tomato leaf/0210.jpg,Tomato leaf
+LR-012,LR-012.jpg,train/Tomato leaf/20140818-tomato-sauce-vicky-wasik-1.jpg,train/Tomato leaf/2334.jpg,Tomato leaf
+LR-013,LR-013.jpg,train/Tomato leaf bacterial spot/05-069f1.jpg,train/Tomato leaf bacterial spot/2008.jpg,Tomato leaf bacterial spot
+LR-014,LR-014.jpg,test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg,test/Tomato leaf mosaic virus/0190.jpg,Tomato leaf mosaic virus
+LR-015,LR-015.jpg,train/Tomato mold leaf/B%29-Leafunsidecladosp-envez.jpg,train/Tomato mold leaf/2393.jpg,Tomato mold leaf
+LR-016,LR-016.jpg,train/Tomato leaf mosaic virus/tomato-leaf-herbicide-damage.jpg,train/Tomato leaf mosaic virus/2238.jpg,Tomato leaf mosaic virus
+LR-017,LR-017.jpg,train/Potato leaf early blight/3785483636_d888419c98_o.jpg,train/Potato leaf early blight/1221.jpg,Potato leaf early blight
+LR-018,LR-018.jpg,train/Tomato leaf bacterial spot/bac-spot.jpg,train/Tomato leaf bacterial spot/2070.jpg,Tomato leaf bacterial spot
+LR-019,LR-019.jpg,train/Tomato Septoria leaf spot/5315825271570432-600x272.jpeg.jpg,train/Tomato Septoria leaf spot/1884.jpg,Tomato Septoria leaf spot
+LR-020,LR-020.jpg,train/Tomato mold leaf/leaf_mold_tomato4x1200.jpg,train/Tomato mold leaf/2437.jpg,Tomato mold leaf
+LR-021,LR-021.jpg,train/Tomato leaf late blight/tomato.early.blightH.jpg,train/Tomato leaf late blight/2204.jpg,Tomato leaf late blight
+LR-022,LR-022.jpg,train/Tomato leaf bacterial spot/bacterialLeafSpot04-xqxm03.jpg,train/Tomato leaf bacterial spot/2084.jpg,Tomato leaf bacterial spot
+LR-023,LR-023.jpg,train/Potato leaf late blight/LateBlight03.jpg,train/Potato leaf late blight/1345.jpg,Potato leaf late blight
+LR-024,LR-024.jpg,train/Potato leaf late blight/LB_potato_leaf_topside.jpg,train/Potato leaf late blight/1335.jpg,Potato leaf late blight
+LR-025,LR-025.jpg,test/Tomato Septoria leaf spot/RARZ4.jpg,test/Tomato Septoria leaf spot/0165.jpg,Tomato Septoria leaf spot
+LR-026,LR-026.jpg,train/Potato leaf early blight/blight-leaf-top.jpg,train/Potato leaf early blight/1258.jpg,Potato leaf early blight
+LR-027,LR-027.jpg,train/Tomato Septoria leaf spot/septoria-leaf-spot-tomatoes1x2400-17g2jzo.jpg,train/Tomato Septoria leaf spot/1958.jpg,Tomato Septoria leaf spot
+LR-028,LR-028.jpg,test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,test/Tomato leaf late blight/0177.jpg,Tomato leaf late blight
+LR-029,LR-029.jpg,train/Tomato leaf yellow virus/TYLCV-tomate-DB-442-167.jpg,train/Tomato leaf yellow virus/2280.jpg,Tomato leaf yellow virus
+LR-030,LR-030.jpg,train/Tomato leaf mosaic virus/Tomato%2Bmosaic%2Bvirus.jpg,train/Tomato leaf mosaic virus/2218.jpg,Tomato leaf mosaic virus
+LR-031,LR-031.jpg,train/Tomato Early blight leaf/early-blight-in-high-tunnel-tomatoes-19tm74h.jpg,train/Tomato Early blight leaf/1836.jpg,Tomato Early blight leaf
+LR-032,LR-032.jpg,train/Tomato Septoria leaf spot/septoria+leaf+spota.jpg,train/Tomato Septoria leaf spot/1951.jpg,Tomato Septoria leaf spot
+LR-033,LR-033.jpg,train/Tomato leaf/DSCN1016.JPG.jpg,train/Tomato leaf/2341.jpg,Tomato leaf
+LR-034,LR-034.jpg,train/Tomato leaf yellow virus/DSC_3019_320x209.jpg,train/Tomato leaf yellow virus/2272.jpg,Tomato leaf yellow virus
+LR-035,LR-035.jpg,train/Tomato mold leaf/23601051_1572608349449262_2029169498_o.jpg,train/Tomato mold leaf/2383.jpg,Tomato mold leaf
+LR-036,LR-036.jpg,train/Tomato Early blight leaf/early_blight_tomato.jpg,train/Tomato Early blight leaf/1845.jpg,Tomato Early blight leaf
+LR-037,LR-037.jpg,train/Tomato Early blight leaf/Tomato-diseases-prevention-treatment.-Early-blight..jpg,train/Tomato Early blight leaf/1823.jpg,Tomato Early blight leaf
+LR-038,LR-038.jpg,train/Tomato leaf/IMG_3192.JPG.jpg,train/Tomato leaf/2345.jpg,Tomato leaf
+LR-039,LR-039.jpg,train/Tomato leaf yellow virus/IU-TYLCV_img_6.jpg,train/Tomato leaf yellow virus/2277.jpg,Tomato leaf yellow virus
+LR-040,LR-040.jpg,train/Tomato leaf late blight/late-blight-tom-leaf.jpg,train/Tomato leaf late blight/2160.jpg,Tomato leaf late blight
+LR-041,LR-041.jpg,train/Tomato Early blight leaf/early-blight-pp-labeled_orig.jpg,train/Tomato Early blight leaf/1841.jpg,Tomato Early blight leaf
+LR-042,LR-042.jpg,train/Tomato leaf late blight/Late_blight_on_tomato_leaf_%287871756748%29.jpg,train/Tomato leaf late blight/2141.jpg,Tomato leaf late blight
+LR-043,LR-043.jpg,train/Tomato leaf bacterial spot/Leaf%2Bspot%2B1000.jpg,train/Tomato leaf bacterial spot/2050.jpg,Tomato leaf bacterial spot
+LR-044,LR-044.jpg,train/Tomato leaf bacterial spot/Bacterial_spots586.jpg,train/Tomato leaf bacterial spot/2040.jpg,Tomato leaf bacterial spot
+LR-045,LR-045.jpg,train/Tomato leaf mosaic virus/mosiac-virus3.jpg,train/Tomato leaf mosaic virus/2233.jpg,Tomato leaf mosaic virus
+LR-046,LR-046.jpg,train/Tomato leaf yellow virus/18071.img.jpg,train/Tomato leaf yellow virus/2257.jpg,Tomato leaf yellow virus
+LR-047,LR-047.jpg,train/Potato leaf late blight/Potato-late-blight-in-field-trial-1.jpg,train/Potato leaf late blight/1354.jpg,Potato leaf late blight
+LR-048,LR-048.jpg,train/Tomato Early blight leaf/ebleafb.jpg,train/Tomato Early blight leaf/1850.jpg,Tomato Early blight leaf
+LR-049,LR-049.jpg,train/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-X96EFD.jpg,train/Potato leaf early blight/1292.jpg,Potato leaf early blight
+LR-050,LR-050.jpg,train/Potato leaf early blight/Potato-Blight-on-Leaves.jpg,train/Potato leaf early blight/1247.jpg,Potato leaf early blight

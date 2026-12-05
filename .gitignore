@@ -4,9 +4,11 @@ data/PlantDoc-Dataset/
 data/PlantDoc-Dataset-clone/
 data/leafmaps/
 data/Tomato-leaf-diseases/
+data/label_review_batch1/
 data/raw/
 data/plantdoc-source.zip
 data/*.zip
+data/processed/*.json
 
 # Python / notebook checkpoints
 __pycache__/

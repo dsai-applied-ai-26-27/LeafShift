@@ -1,4 +1,4 @@
-# Week 7 four-answer sheet - LeafShift
+# Four-answer sheet - LeafShift (Week 7 plan, Week 9 update)
 
 | Field | Value |
 |---|---|
@@ -16,6 +16,7 @@
 ## 2. Split
 
 - **PlantVillage: split by group, not by image.** Every retained image has a `split_group_id` in `data/processed/03_plantvillage_leaf_groups.csv`. All images with the same ID go to the same side, training or validation. A random split would leak: in the published leaf maps almost every leaf appears in 4 images. The manifest has 3,362 unique split IDs covering 17,080 images.
+- **Frozen assignment (Week 9).** `data/processed/06_plantvillage_frozen_split.csv` assigns every retained photo (17,066) to train or validation by class-scoped group (3,364 groups), seed 42, built by `src/06_freeze_plantvillage_split.py`. Sizes: 13,734 train and 3,332 validation, about 20% validation per class (mosaic virus: 373 train, 0 validation). Sizes and per-class counts are in `data/processed/06_plantvillage_split_summary.json`. The assignment is frozen and is not changed for later runs.
 - **PlantDoc: test only, closed.** It is never used for training, hyperparameters, thresholds, or the colour-versus-segmented setting. Model selection uses the PlantVillage validation split only. The 71 retained images from the official PlantDoc test folder are scored once, at the end.
 - **Same assignment everywhere.** Colour and segmented images, B0, B1 and the CNN all use the same split file and the same PlantDoc test images. No model sees a different split.
 - **Tomato mosaic virus.** All 373 images form one capture group, so a group split cannot put the class on both sides. The whole class goes into training, so validation has 9 classes and mosaic virus has no in-domain score. The lab-to-field gap is reported per class and as a macro-F1 difference over those 9 classes; mosaic virus gets its PlantDoc score only. The headline PlantDoc macro-F1 averages all 10 classes.
@@ -34,5 +35,8 @@ The risk stays open until the label review is done:
 - **Reviewers:** Armin Memisevic and Muhammed Pasic review independently, without seeing the original labels. Emin Hadziabdic prepares the sample and adjudicates disagreements.
 - **Agreement:** percent agreement and Cohen's kappa over three outcomes (correct, wrong, unusable), with a bootstrap confidence interval. Kappa is computed before adjudication. Kappa below 0.40 means the labels are too unstable for a confident per-class claim and the result is reported as inconclusive.
 - **Evaluation:** the headline macro-F1 is on the closed PlantDoc test set. As a secondary analysis of label noise, macro-F1 is also reported on the full cleaned 868 and on the subset both reviewers agree is correct. The difference is evidence about label noise, not proof, because the agreed subset may also be easier.
+
+- **Six missed pairs.** The 868 count includes 6 missed near-duplicate pairs (12 photos) listed in `data/processed/04_plantdoc_missed_duplicate_candidates.csv`. Applying the cleaning rule would remove 10 train-side photos (4 conflicting-label pairs lose both copies, 2 same-label pairs lose one), leaving 858 photos. The closed test count (71) would not change. The pairs stay in the count as open work, stated here and in `docs/raw/08_week9_response.md`.
+- **First batch (Week 9).** A blind first batch of 50 photos (5 per class, seed 42) is prepared by `src/07_prepare_label_review_batch.py` in `data/processed/04_plantdoc_label_review_batch1.csv`, with renamed copies shared on Drive (not kept in this repository). The label key is kept separate for the adjudicator. Agreement so far is pending: the two reviewers have not entered outcomes yet, so no kappa is reported yet.
 
 **Sources:** Noyan (2022), https://arxiv.org/abs/2206.04374. Singh et al. (2020), https://doi.org/10.1145/3371158.3371196.

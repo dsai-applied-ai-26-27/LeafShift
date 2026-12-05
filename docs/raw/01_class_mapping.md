@@ -18,7 +18,7 @@ This is the required class-mapping table from the Week 3 feedback, updated for t
 | Potato late blight | `Potato___Late_blight` | `Potato leaf late blight` | 1,000 | 1,000 | 105 | 92 |
 | **Total** | | | **17,080** | **17,066** | **966** | **868** |
 
-PlantVillage counts exclude 14 extra copies of byte-identical images. Grouping affects future splits and does not remove additional images from the table.
+PlantVillage counts exclude 14 extra copies of byte-identical images. Grouping defines the frozen split (see below) and does not remove additional images from the table.
 
 PlantDoc counts pool the original train and test folders. The official test folder holds 85 of the 966 raw images and 71 of the 868 retained images. The cleaned set has 797 training images and 71 test images.
 
@@ -46,7 +46,7 @@ The rule: if the copies of one source photo carry different labels, every copy i
 
 All 373 PlantVillage tomato mosaic virus images belong to one capture series, so a group split cannot put this class on both sides of a train/validation split.
 
-**Decision (Week 7 feedback, point 1).** All 373 mosaic images stay entirely in the training set. The validation split therefore has 9 classes, and the in-domain PlantVillage score for tomato mosaic virus is reported as **unavailable**. The lab-to-field gap is shown per class and as a macro-F1 difference over the 9 classes that have a validation score. Mosaic virus gets its PlantDoc score only, and the headline PlantDoc macro-F1 averages all 10 classes. PlantDoc is the final test set and is not affected by this choice. The grouping manifest is `data/processed/03_plantvillage_leaf_groups.csv`; a fixed train/validation assignment is not frozen yet.
+**Decision (Week 7 feedback, point 1).** All 373 mosaic images stay entirely in the training set. The validation split therefore has 9 classes, and the in-domain PlantVillage score for tomato mosaic virus is reported as **unavailable**. The lab-to-field gap is shown per class and as a macro-F1 difference over the 9 classes that have a validation score. Mosaic virus gets its PlantDoc score only, and the headline PlantDoc macro-F1 averages all 10 classes. PlantDoc is the final test set and is not affected by this choice. The grouping manifest is `data/processed/03_plantvillage_leaf_groups.csv`. The train/validation assignment is now frozen in `data/processed/06_plantvillage_frozen_split.csv` (seed 42, built by `src/06_freeze_plantvillage_split.py`): 13,734 train and 3,332 validation photos. See `docs/raw/08_week9_response.md`.
 
 ## PlantDoc label-review plan
 

@@ -4,6 +4,8 @@
 
 This is a design for two separate tests, not an evaluation protocol. No model has been trained yet.
 
+> Status update (Week 9): the B1 baseline has since run on the frozen validation split. The CNN and Grad-CAM parts are still pending. See `08_week9_response.md`.
+
 ## 1. Background
 
 - **Two training versions.** Train the same model twice on the same leaf-grouped PlantVillage split:

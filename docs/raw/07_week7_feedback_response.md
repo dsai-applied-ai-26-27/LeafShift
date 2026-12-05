@@ -1,5 +1,7 @@
 # Week 7 response to the Week 3 and Week 7 feedback
 
+> Status note (Week 9): the split is now frozen and B0/B1 have run on validation. See `08_week9_response.md`. The open items below describe the Week 7 position.
+
 | Field | Value |
 |---|---|
 | Project | LeafShift: lab-to-field gap in tomato and potato leaf disease recognition |

@@ -11,7 +11,7 @@ Python • Jupyter • Reproducible data pipeline
 ![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
-![Status](https://img.shields.io/badge/Status-Finished-2f6b3c)
+![Status](https://img.shields.io/badge/Status-Baselines%20complete-2f6b3c)
 
 </div>
 
@@ -21,9 +21,9 @@ Python • Jupyter • Reproducible data pipeline
 
 LeafShift takes a photo of a tomato or potato leaf and names the disease. It covers ten classes, eight for tomato and two for potato. Every answer comes with a confidence score. If the model is not sure, it says "uncertain, ask an agronomist". It does not give treatment advice.
 
-The model learns from PlantVillage, a set of clean lab photos, and is tested on PlantDoc, a set of photos taken in the field. That gap is the main question of the project: a model can look strong on lab photos and still fail on real field photos.
+Models learn from PlantVillage, a set of clean lab photos. PlantDoc, a set of field photos, stays closed until one final score at the end. That gap is the main question of the project: a model can look strong on lab photos and still fail on real field photos.
 
-We compare three models: one that always picks the most common class, one that uses simple colour and shape features, and a neural network that starts from a model already trained on other images. All three are scored with macro-F1, and we report the drop from lab photos to field photos. This repository holds the data checks, the cleaned lists and the notebooks.
+On the frozen lab validation split, the majority-class baseline scored macro-F1 0.0541 and a linear SVM on colour and shape features scored 0.7263. A neural network will be scored on the same validation split next, then once on the closed field test. This repository holds the data checks, the cleaned lists and the notebooks.
 
 ## 📋 Table of Contents
 
@@ -54,7 +54,7 @@ Both sets come from their original GitHub pages, not from Kaggle copies. The exa
 | Potato late blight | 1,000 | 1,000 | 105 | 92 |
 | **Total** | **17,080** | **17,066** | **966** | **868** |
 
-The official PlantDoc test folder has 85 photos before cleaning and 71 after. We keep it closed and use it only for the final score. We also compare colour photos with photos that have the background removed. Both versions get a score. We never pick one because it did better on PlantDoc.
+The official PlantDoc test folder has 85 photos before cleaning and 71 after. We keep it closed and use it only for the final score. Colour and background-removed versions will both be reported as an experiment when the neural network is trained. Neither version will be picked because it did better on PlantDoc.
 
 ## 🧹 Data quality
 
@@ -71,9 +71,9 @@ The official PlantDoc test folder has 85 photos before cleaning and 71 after. We
 - 49 pairs of similar photos formed 45 groups. We removed 73 photos.
 - We removed 25 photos that are not field photos: slides, title cards, a figure grid and a drawing. This leaves 868 photos, 797 outside the official test folder and 71 inside it.
 - One photo was in both lists, so we removed it once.
-- Six more pairs may be the same photo. We left them in the 868 and listed them as open work.
+- Six more pairs may be the same photo. We left them in the 868 and listed them as open work. If the cleaning rule were applied to them, 10 train photos would leave (858 kept, test 71 unchanged).
 
-The full decisions are in the CSV files in [`data/processed/`](data/processed/). The reasons are in the [class mapping](docs/raw/01_class_mapping.md) and the [project notes](docs/raw/07_week7_feedback_response.md).
+The full decisions are in the CSV files in [`data/processed/`](data/processed/). The reasons are in the [class mapping](docs/raw/01_class_mapping.md) and the [Week 9 response](docs/raw/08_week9_response.md).
 
 ## 📊 Results
 
@@ -84,7 +84,7 @@ The full decisions are in the CSV files in [`data/processed/`](data/processed/).
 | Kept | **17,066** | **868** |
 | Official test folder | not used | 85 raw, **71** kept |
 
-The final set has 17,066 lab photos and 868 field photos. The closed test uses 71 photos. All three models are scored with macro-F1, and we show how far the score drops on field photos. We do not use the test labels to pick a model or a setting. Six possible duplicate pairs stay in the set and are listed as open work.
+The final set has 17,066 lab photos and 868 field photos. On the frozen validation split (13,734 train, 3,332 validation, seed 42), the majority-class baseline scored macro-F1 0.0541 and the linear SVM baseline scored 0.7263. The neural network run and the one-time closed field score (71 photos) are still to come. We do not use test labels to pick a model or a setting. Six possible duplicate pairs stay in the set, stated in the Week 9 response.
 
 ## 👥 Team
 
