@@ -1,51 +1,51 @@
 review_id,file,reviewer1_outcome,reviewer2_outcome,adjudicated_outcome,notes
-LR-001,LR-001.jpg,,,,
-LR-002,LR-002.jpg,,,,
-LR-003,LR-003.jpg,,,,
-LR-004,LR-004.jpg,,,,
-LR-005,LR-005.jpg,,,,
-LR-006,LR-006.jpg,,,,
-LR-007,LR-007.jpg,,,,
-LR-008,LR-008.jpg,,,,
-LR-009,LR-009.jpg,,,,
-LR-010,LR-010.jpg,,,,
-LR-011,LR-011.jpg,,,,
-LR-012,LR-012.jpg,,,,
-LR-013,LR-013.jpg,,,,
-LR-014,LR-014.jpg,,,,
-LR-015,LR-015.jpg,,,,
-LR-016,LR-016.jpg,,,,
-LR-017,LR-017.jpg,,,,
-LR-018,LR-018.jpg,,,,
-LR-019,LR-019.jpg,,,,
-LR-020,LR-020.jpg,,,,
-LR-021,LR-021.jpg,,,,
-LR-022,LR-022.jpg,,,,
-LR-023,LR-023.jpg,,,,
-LR-024,LR-024.jpg,,,,
-LR-025,LR-025.jpg,,,,
-LR-026,LR-026.jpg,,,,
-LR-027,LR-027.jpg,,,,
-LR-028,LR-028.jpg,,,,
-LR-029,LR-029.jpg,,,,
-LR-030,LR-030.jpg,,,,
-LR-031,LR-031.jpg,,,,
-LR-032,LR-032.jpg,,,,
-LR-033,LR-033.jpg,,,,
-LR-034,LR-034.jpg,,,,
-LR-035,LR-035.jpg,,,,
-LR-036,LR-036.jpg,,,,
-LR-037,LR-037.jpg,,,,
-LR-038,LR-038.jpg,,,,
-LR-039,LR-039.jpg,,,,
-LR-040,LR-040.jpg,,,,
-LR-041,LR-041.jpg,,,,
-LR-042,LR-042.jpg,,,,
-LR-043,LR-043.jpg,,,,
-LR-044,LR-044.jpg,,,,
-LR-045,LR-045.jpg,,,,
-LR-046,LR-046.jpg,,,,
-LR-047,LR-047.jpg,,,,
-LR-048,LR-048.jpg,,,,
-LR-049,LR-049.jpg,,,,
-LR-050,LR-050.jpg,,,,
+LR-001,LR-001.jpg,wrong,wrong,,Armin: unsure: early or late blight
+LR-002,LR-002.jpg,wrong,wrong,,Armin: several leaves and patterns
+LR-003,LR-003.jpg,wrong,wrong,,Armin: unsure: leaf mold patches plus one ringed spot
+LR-004,LR-004.jpg,wrong,wrong,,Armin: another crop
+LR-005,LR-005.jpg,correct,correct,,Armin: looks like: Potato early blight
+LR-006,LR-006.jpg,wrong,wrong,,Armin: unsure: white leaf margins
+LR-007,LR-007.jpg,wrong,wrong,,Armin: unsure: leaf mold or late blight
+LR-008,LR-008.jpg,wrong,wrong,,Armin: low quality scan
+LR-009,LR-009.jpg,correct,correct,,Armin: looks like: Potato late blight
+LR-010,LR-010.jpg,correct,correct,,Armin: looks like: Tomato late blight
+LR-011,LR-011.jpg,correct,correct,,Armin: looks like: Tomato healthy
+LR-012,LR-012.jpg,correct,correct,,Armin: looks like: Tomato healthy
+LR-013,LR-013.jpg,correct,correct,,Armin: looks like: Tomato Septoria leaf spot
+LR-014,LR-014.jpg,wrong,wrong,,Armin: unsure crop: mottle on non tomato leaf
+LR-015,LR-015.jpg,correct,wrong,wrong,Armin: looks like: Tomato early blight; Muhammed: unsure: early blight or septoria leaf
+LR-016,LR-016.jpg,wrong,wrong,,Armin: unsure: vein pattern unclear
+LR-017,LR-017.jpg,wrong,wrong,,Armin: unsure: early or late blight
+LR-018,LR-018.jpg,wrong,wrong,,Armin: collage of four photos
+LR-019,LR-019.jpg,correct,correct,,Armin: looks like: Tomato Septoria leaf spot
+LR-020,LR-020.jpg,correct,correct,,Armin: looks like: Tomato leaf mold
+LR-021,LR-021.jpg,wrong,wrong,,Armin: unsure: early blight or bacterial spot
+LR-022,LR-022.jpg,correct,wrong,wrong,Armin: looks like: Tomato bacterial spot; Muhammed: unsure: bacterial spot or tomato early blight
+LR-023,LR-023.jpg,correct,correct,,Armin: looks like: Potato early blight
+LR-024,LR-024.jpg,correct,wrong,correct,Armin: looks like: Potato late blight; Muhammed: unsure: can be either potato blight class
+LR-025,LR-025.jpg,wrong,wrong,,Armin: unsure: spots and yellowing
+LR-026,LR-026.jpg,correct,correct,,Armin: looks like: Tomato late blight
+LR-027,LR-027.jpg,wrong,wrong,,Armin: unsure: bacterial spot or Septoria
+LR-028,LR-028.jpg,correct,correct,,Armin: looks like: Tomato late blight
+LR-029,LR-029.jpg,correct,correct,,Armin: looks like: Tomato yellow leaf curl virus
+LR-030,LR-030.jpg,wrong,wrong,,Armin: several patterns
+LR-031,LR-031.jpg,wrong,correct,correct,Armin: two patterns: chlorosis and one lesion; Muhammed: looks like: tomato late blight
+LR-032,LR-032.jpg,wrong,correct,correct,Armin: unsure: small spots fit several classes; Muhammed: looks like: tomato septoria leaf
+LR-033,LR-033.jpg,wrong,wrong,,Armin: another crop: pepper
+LR-034,LR-034.jpg,wrong,wrong,,Armin: unsure: yellowing only
+LR-035,LR-035.jpg,wrong,correct,correct,Armin: unsure: few pale spots; Muhammed: looks like: tomato healthy
+LR-036,LR-036.jpg,wrong,wrong,,Armin: whole plant with several patterns
+LR-037,LR-037.jpg,wrong,wrong,,Armin: unsure: yellowing with edge lesions
+LR-038,LR-038.jpg,correct,correct,,Armin: looks like: Tomato healthy
+LR-039,LR-039.jpg,wrong,wrong,,Armin: collage of four photos
+LR-040,LR-040.jpg,correct,correct,,Armin: looks like: Tomato late blight
+LR-041,LR-041.jpg,wrong,correct,correct,Armin: unsure: edge necrosis plus printed text label; Muhammed: text early blight present in picture
+LR-042,LR-042.jpg,wrong,wrong,,Armin: unsure: single young lesion
+LR-043,LR-043.jpg,correct,correct,,Armin: looks like: Tomato Septoria leaf spot
+LR-044,LR-044.jpg,wrong,wrong,,Armin: unsure crop
+LR-045,LR-045.jpg,wrong,wrong,,Armin: another crop: tobacco
+LR-046,LR-046.jpg,wrong,wrong,,Armin: unsure: mosaic or leaf curl virus
+LR-047,LR-047.jpg,correct,correct,,Armin: looks like: Potato late blight
+LR-048,LR-048.jpg,wrong,wrong,,Armin: unsure: tomato or potato early blight
+LR-049,LR-049.jpg,wrong,correct,correct,Armin: unsure: early or late blight; Muhammed: looks like: potato early blight; Adjudicated: correct (septoria)
+LR-050,LR-050.jpg,correct,correct,,Armin: looks like: Potato late blight
