@@ -55,7 +55,10 @@ def score_agreement() -> None:
         result["percent_agreement"] = round(sum(1 for x, y in zip(a, b) if x == y) / len(a), 4)
         result["cohen_kappa"] = round(kappa(a, b), 4)
         result["kappa_below_0_40"] = result["cohen_kappa"] < 0.40
-    summary = json.load(open(SUMMARY, encoding="utf-8"))
+    if SUMMARY.exists():
+        summary = json.load(open(SUMMARY, encoding="utf-8"))
+    else:
+        summary = {"batch_size": len(rows), "seed": SEED, "outcomes": OUTCOMES}
     summary["agreement"] = result
     with open(SUMMARY, "w", encoding="utf-8") as fh:
         json.dump(summary, fh, indent=2, sort_keys=True)
