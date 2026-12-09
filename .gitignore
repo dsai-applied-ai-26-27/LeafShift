@@ -18,7 +18,12 @@ __pycache__/
 venv/
 .env
 .DS_Store
+.wagents/
+
 *.bak
 
 # Local outputs
 outputs/
+
+models/
+*.pth
