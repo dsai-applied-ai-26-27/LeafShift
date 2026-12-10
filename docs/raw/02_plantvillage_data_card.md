@@ -2,10 +2,10 @@
 
 | Field | Value |
 |---|---|
-| Name | PlantVillage, colour images (`raw/color`); we use the 10 tomato and potato classes that PlantDoc also has |
+| Name | PlantVillage, color images (`raw/color`); we use the 10 tomato and potato classes that PlantDoc also has |
 | Link | https://github.com/spMohanty/PlantVillage-Dataset (original release), audited at commit `7f7ecc7e1eaca78107e3affe7cb5abd9427e139a` |
 | Creator and purpose | David P. Hughes and Marcel Salathé (PlantVillage). An open-access set of expert-curated images of healthy and infected leaves, released to enable the development of mobile disease diagnostics. Dataset paper: https://arxiv.org/abs/1511.08060. Benchmark paper: Mohanty, Hughes and Salathé (2016), https://doi.org/10.3389/fpls.2016.01419 |
-| Size | Colour folder: 54,305 images in 38 classes (the paper reports 54,306). Our 10 classes: 17,080 images, all 256 x 256 px; 17,066 after cleaning |
+| Size | Color folder: 54,305 images in 38 classes (the paper reports 54,306). Our 10 classes: 17,080 images, all 256 x 256 px; 17,066 after cleaning |
 | Target | The class (crop and disease, or healthy), given by the folder name |
 | License | CC BY-SA 3.0, declared in the repository's `README_HF.md` (the dataset card of the official Hugging Face mirror `mohanty/PlantVillage`). The repository itself has no LICENSE file. Course use is allowed with attribution. ShareAlike applies to any image set we derive and publish. We do not store images in our repository |
 | Role in LeafShift | Training data and in-domain validation set |

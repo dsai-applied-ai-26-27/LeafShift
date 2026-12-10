@@ -1,0 +1,31 @@
+image_path,true_class,pred_class,confidence,prob_true_class
+Tomato___Septoria_leaf_spot/cd2cd0c6-bf72-4bfb-9647-58f5358638d4___Matt.S_CG 6020.JPG,Tomato Septoria leaf spot,Tomato late blight,0.998437,0.001337
+Tomato___Septoria_leaf_spot/13bc2fc9-24ab-44c5-bf5d-ea0d1a68798f___Matt.S_CG 0980.JPG,Tomato Septoria leaf spot,Tomato bacterial spot,0.996839,0.001698
+Tomato___Late_blight/f879b7d4-efe4-4b31-8a89-35db50d561c9___RS_Late.B 4897.JPG,Tomato late blight,Tomato early blight,0.995453,0.004504
+Tomato___Late_blight/8168a850-1360-49cf-8ecc-77730cc24ac5___RS_Late.B 4979.JPG,Tomato late blight,Potato late blight,0.968778,0.030227
+Tomato___Early_blight/5ac54e63-40a4-4651-a900-fd3ab4d32bae___RS_Erly.B 7727.JPG,Tomato early blight,Tomato late blight,0.9636,0.036378
+Potato___Late_blight/2565077d-44d3-4213-82c2-bf5ae9a64368___RS_LB 3295.JPG,Potato late blight,Tomato late blight,0.961204,0.034224
+Potato___Late_blight/93935af4-3aae-4dd6-90d9-fb28e439faf0___RS_LB 3299.JPG,Potato late blight,Tomato late blight,0.953304,0.024743
+Tomato___Bacterial_spot/8833a1e2-425e-4902-9883-2727ad858d23___UF.GRC_BS_Lab Leaf 9103.JPG,Tomato bacterial spot,Tomato late blight,0.947315,0.052609
+Tomato___Septoria_leaf_spot/07a4190c-b0c0-4e03-9ad5-474938c837d2___Matt.S_CG 1242.JPG,Tomato Septoria leaf spot,Tomato bacterial spot,0.939805,0.058963
+Potato___Late_blight/93d91b96-e024-477c-9b76-796e3f1614d4___RS_LB 3297.JPG,Potato late blight,Tomato late blight,0.932929,0.066682
+Tomato___Late_blight/ba98d073-d05a-4dfd-ae35-3f1fda2c3110___RS_Late.B 4843.JPG,Tomato late blight,Tomato early blight,0.92419,0.075803
+Tomato___Early_blight/3be94535-c405-4f67-99cb-6ffc5f596639___RS_Erly.B 7783.JPG,Tomato early blight,Tomato late blight,0.923548,0.064371
+Tomato___Early_blight/d4d20c99-4cf3-4ecc-95ae-a964560cfeed___RS_Erly.B 9604.JPG,Tomato early blight,Tomato late blight,0.906364,0.093596
+Potato___Late_blight/dd55ba8d-a425-4b06-9996-bbf315d71e6e___RS_LB 2737.JPG,Potato late blight,Tomato late blight,0.845578,0.154422
+Tomato___Bacterial_spot/13b8bbd3-32cf-4c69-bffb-870b7b6720e0___UF.GRC_BS_Lab Leaf 8890.JPG,Tomato bacterial spot,Tomato yellow leaf curl virus,0.81454,0.185455
+Tomato___Late_blight/766771e1-8e8e-4ce4-9af6-b4ed91c9e80a___RS_Late.B 6881.JPG,Tomato late blight,Tomato early blight,0.801,0.198972
+Tomato___Bacterial_spot/3fa087fa-ee1e-4c2a-92da-66230e00ea44___UF.GRC_BS_Lab Leaf 0706.JPG,Tomato bacterial spot,Tomato early blight,0.798331,0.201631
+Tomato___Bacterial_spot/2cafa053-4dd6-4528-bb4f-53e4afeecefe___GCREC_Bact.Sp 2968.JPG,Tomato bacterial spot,Tomato early blight,0.77146,0.034721
+Tomato___Late_blight/5aac391c-87ed-44cd-84f0-a7bf235003fd___RS_Late.B 4842.JPG,Tomato late blight,Tomato early blight,0.752242,0.247739
+Tomato___Tomato_Yellow_Leaf_Curl_Virus/733e5236-e8c7-4f8a-ac55-e58effc3fdc2___YLCV_NREC 2516.JPG,Tomato yellow leaf curl virus,Tomato leaf mold,0.741934,0.257711
+Tomato___Early_blight/49c8f57f-3418-45db-b807-6192c20dfc6a___RS_Erly.B 7784.JPG,Tomato early blight,Tomato late blight,0.68701,0.290772
+Potato___Late_blight/8b0ef54c-6d28-47bb-a657-287afbb8a620___RS_LB 3298.JPG,Potato late blight,Tomato late blight,0.684253,0.315718
+Tomato___Bacterial_spot/90658246-1e73-4771-942c-17722d5e4634___GCREC_Bact.Sp 2967.JPG,Tomato bacterial spot,Tomato early blight,0.630752,0.366206
+Tomato___Leaf_Mold/86bcc70f-66dd-40ec-8bf5-d260f58cb25d___Crnl_L.Mold 7004.JPG,Tomato leaf mold,Tomato late blight,0.618568,0.295495
+Tomato___Bacterial_spot/a3f9c2ae-4fe3-4d7d-9812-2327e3da5f44___GCREC_Bact.Sp 6099.JPG,Tomato bacterial spot,Tomato late blight,0.616606,0.381554
+Tomato___Bacterial_spot/7f9db1b1-be27-463e-a47f-18e680239b3d___UF.GRC_BS_Lab Leaf 0616.JPG,Tomato bacterial spot,Tomato late blight,0.613983,0.385769
+Tomato___Late_blight/a4e72582-b214-412a-a3ae-5a75da76973f___RS_Late.B 6884.JPG,Tomato late blight,Tomato early blight,0.522689,0.477125
+Tomato___Leaf_Mold/167ce5ce-ef32-4544-a7aa-d05d315ef61a___Crnl_L.Mold 9113.JPG,Tomato leaf mold,Tomato late blight,0.50502,0.49492
+Tomato___Leaf_Mold/aaac4e3a-fe49-435a-a933-e7099b3456a5___Crnl_L.Mold 9093.JPG,Tomato leaf mold,Tomato Septoria leaf spot,0.490477,0.209746
+Tomato___Early_blight/c5ab9d87-f1bf-4fce-8133-c80ac2d52dd5___RS_Erly.B 7849.JPG,Tomato early blight,Tomato Septoria leaf spot,0.478397,0.407528

@@ -1,6 +1,6 @@
 # Week 7 response to the Week 3 and Week 7 feedback
 
-> Status note (Week 9): the split is now frozen and B0/B1 have run on validation. See `08_week9_response.md`. The open items below describe the Week 7 position.
+> Status note (10 December 2026): the split is frozen, B0 and B1 have run on validation (0.0541 and 0.7263), and both CNNs have run on validation (color 0.9884, segmented 0.9706) with Grad-CAM diagnostics. The closed PlantDoc test set has not been scored. See `08_week9_response.md` and `10_cnn_results.md`. The open items below describe the Week 7 position and are kept unchanged as the dated Week 7 record.
 
 | Field | Value |
 |---|---|
@@ -28,9 +28,9 @@ Both datasets come from their original GitHub releases, at audited commits, not 
 
 ### 1. Background bias in PlantVillage
 
-We will show it with Grad-CAM on lab and field images (Selvaraju et al., 2017). We will also train the same model on colour and on background-removed (segmented) PlantVillage images, on the same grouped split, and compare both on PlantDoc. Every colour image has a segmented counterpart, matched by file stem plus the `_final_masked` suffix.
+We will show it with Grad-CAM on lab and field images (Selvaraju et al., 2017). We will also train the same model on color and on background-removed (segmented) PlantVillage images, on the same grouped split, and compare both on PlantDoc. Every color image has a segmented counterpart, matched by file stem plus the `_final_masked` suffix.
 
-Noyan (2022) shows that capture bias also affects the leaf itself, so the segmented comparison measures only the background part. Segmented images have a black background while PlantDoc images have natural ones, so the comparison still involves a background change at test time (Ahmad et al., 2023). PlantDoc is never used to choose between colour and segmented inputs; both are reported as an experiment, each with its own confidence interval. Details: `docs/raw/05_background_vs_label_noise.md`.
+Noyan (2022) shows that capture bias also affects the leaf itself, so the segmented comparison measures only the background part. Segmented images have a black background while PlantDoc images have natural ones, so the comparison still involves a background change at test time (Ahmad et al., 2023). PlantDoc is never used to choose between color and segmented inputs; both are reported as an experiment, each with its own confidence interval. Details: `docs/raw/05_background_vs_label_noise.md`.
 
 ### 2. Leakage inside PlantVillage
 
@@ -51,7 +51,7 @@ The cleaning rule: if the copies of one source photo carry different labels, eve
 - **Duplicate review:** 49 perceptual-hash pairs form 45 groups of repeated source photos. All copies in 26 conflicting-label groups are excluded. In 19 same-label groups one representative is kept; in one of them (`PD-010`, tomato yellow leaf curl virus) the representative was later excluded as a non-photograph (`NP-019`), so 18 groups now keep an image.
 - **Totals:** 73 duplicate images and 25 non-photographs are excluded, 98 in total. The retained manifest holds 868 images: 966 - 73 - 25.
 - **Log:** 117 decision rows over 116 unique images, with a stage and a final action. The representative of `PD-010` has a duplicate-stage retain and a non-photo-stage exclude; the final decision is exclude, and the group retains no image.
-- **Non-photographs:** presentation slides, title cards, covers with title text, one labelled figure grid and one botanical drawing. Exclusions per class: tomato Septoria 7, tomato early blight 3, tomato bacterial spot 4, tomato yellow leaf curl virus 4, tomato leaf mold 3, tomato healthy 1, tomato mosaic virus 1, potato early blight 1, potato late blight 1, tomato late blight 0.
+- **Non-photographs:** presentation slides, title cards, covers with title text, one labeled figure grid and one botanical drawing. Exclusions per class: tomato Septoria 7, tomato early blight 3, tomato bacterial spot 4, tomato yellow leaf curl virus 4, tomato leaf mold 3, tomato healthy 1, tomato mosaic virus 1, potato early blight 1, potato late blight 1, tomato late blight 0.
 - **Open issue:** a later check found 6 near-duplicate pairs at distances 6 to 14 that the rule missed. They are listed in `data/processed/04_plantdoc_missed_duplicate_candidates.csv` and are still in the 868. If all are confirmed and resolved, the manifest falls to 858. Other missed pairs may exist.
 
 The label review is the next step and is specified in Part 2, point 3. Files: `data/processed/04_plantdoc_cleaning_log.csv`, `04_plantdoc_clean_manifest.csv`, `04_plantdoc_duplicate_pairs.csv`, `04_plantdoc_nonphoto_candidates.csv`.
@@ -98,11 +98,11 @@ The handout matrix has been checked in the submitted file: one header row and fi
 
 ### 5. Four-answer sheet
 
-`docs/raw/06_four_answer_sheet.md` answers the four questions directly. It includes why beating B1 is meaningful (B1 is the cheap alternative; a CNN that does not beat it on PlantDoc has bought no field robustness; a win requires the 95% interval of the macro-F1 difference to exclude 0) and the split rule (grouped by `split_group_id`, PlantDoc test only and closed, same assignment for colour, segmented, B0, B1 and the CNN, mosaic virus training-only).
+`docs/raw/06_four_answer_sheet.md` answers the four questions directly. It includes why beating B1 is meaningful (B1 is the cheap alternative; a CNN that does not beat it on PlantDoc has bought no field robustness; a win requires the 95% interval of the macro-F1 difference to exclude 0) and the split rule (grouped by `split_group_id`, PlantDoc test only and closed, same assignment for color, segmented, B0, B1 and the CNN, mosaic virus training-only).
 
 ### 6. PlantDoc test closed
 
-PlantDoc is never used for training, hyperparameters, thresholds, or the colour-versus-segmented setting. Model selection uses the PlantVillage validation split only. The 71 retained images from the official PlantDoc test folder are scored once, at the end. The colour and segmented models are both reported as an experiment, each with its own score and interval; neither is selected by its PlantDoc score.
+PlantDoc is never used for training, hyperparameters, thresholds, or the color-versus-segmented setting. Model selection uses the PlantVillage validation split only. The 71 retained images from the official PlantDoc test folder are scored once, at the end. The color and segmented models are both reported as an experiment, each with its own score and interval; neither is selected by its PlantDoc score.
 
 ## Required change from Week 3
 
@@ -113,7 +113,7 @@ The class-mapping table for the 10 classes, with counts before and after cleanin
 | PlantVillage | 17,080 | 14 | 17,066 |
 | PlantDoc | 966 | 98 | 868 |
 
-The PlantVillage duplicate check is summarised in Part 1, point 2: 14 byte-identical groups, 61 perceptual-hash pairs, all non-identical pairs reviewed by eye, and a split group for every image.
+The PlantVillage duplicate check is summarized in Part 1, point 2: 14 byte-identical groups, 61 perceptual-hash pairs, all non-identical pairs reviewed by eye, and a split group for every image.
 
 ## Also due in Week 7
 
@@ -151,4 +151,4 @@ All counts above were recomputed from the audited checkouts during this submissi
 
 ## Next phase
 
-The next phase starts with the grouped PlantVillage split, B0 and B1, the ImageNet-pretrained CNN, and the colour-versus-segmented comparison. Every result is reported on PlantVillage validation and on the closed PlantDoc test, with 95% bootstrap confidence intervals and the lab-to-field gap in the same metric.
+The next phase starts with the grouped PlantVillage split, B0 and B1, the ImageNet-pretrained CNN, and the color-versus-segmented comparison. Every result is reported on PlantVillage validation and on the closed PlantDoc test, with 95% bootstrap confidence intervals and the lab-to-field gap in the same metric.

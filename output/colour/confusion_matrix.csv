@@ -1,0 +1,10 @@
+,Tomato healthy,Tomato bacterial spot,Tomato early blight,Tomato late blight,Tomato leaf mold,Tomato Septoria leaf spot,Tomato yellow leaf curl virus,Potato early blight,Potato late blight
+Tomato healthy,317,0,0,0,0,0,0,0,0
+Tomato bacterial spot,0,417,3,3,0,0,1,0,0
+Tomato early blight,0,0,195,4,0,1,0,0,0
+Tomato late blight,0,0,5,374,0,0,0,0,1
+Tomato leaf mold,0,0,0,2,185,1,0,0,0
+Tomato Septoria leaf spot,0,2,0,1,0,349,0,0,0
+Tomato yellow leaf curl virus,0,0,0,0,1,0,1070,0,0
+Potato early blight,0,0,0,0,0,0,0,200,0
+Potato late blight,0,0,0,5,0,0,0,0,195

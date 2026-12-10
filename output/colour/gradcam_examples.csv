@@ -1,0 +1,13 @@
+selection,image_path,true_class,pred_class,confidence
+first correct,Tomato___healthy/01700b46-3800-46c6-ab81-09a5f50af525___RS_HL 0108.JPG,Tomato healthy,Tomato healthy,0.999999
+first correct,Tomato___Bacterial_spot/00416648-be6e-4bd4-bc8d-82f43f8a7240___GCREC_Bact.Sp 3110.JPG,Tomato bacterial spot,Tomato bacterial spot,0.92466
+first correct,Tomato___Early_blight/01f87f04-ff38-4aba-b7d1-587aa06e5282___RS_Erly.B 7851.JPG,Tomato early blight,Tomato early blight,0.985471
+first correct,Tomato___Late_blight/005a2c1f-4e15-49e4-9e5c-61dc3ecf9708___RS_Late.B 5096.JPG,Tomato late blight,Tomato late blight,0.99297
+first correct,Tomato___Leaf_Mold/0185befe-f0b5-4848-9677-f33c2237f4e9___Crnl_L.Mold 8729.JPG,Tomato leaf mold,Tomato leaf mold,1.0
+first correct,Tomato___Septoria_leaf_spot/0025c401-7785-49c5-8bef-780a8a0d3652___Matt.S_CG 2694.JPG,Tomato Septoria leaf spot,Tomato Septoria leaf spot,0.999999
+first correct,Tomato___Tomato_Yellow_Leaf_Curl_Virus/004273e3-e283-4ec6-b597-d0de1bfbc590___YLCV_GCREC 2434.JPG,Tomato yellow leaf curl virus,Tomato yellow leaf curl virus,1.0
+first correct,Potato___Early_blight/001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B 8178.JPG,Potato early blight,Potato early blight,1.0
+first correct,Potato___Late_blight/0085ef03-aec3-431a-99a1-de286e10c0cf___RS_LB 2949.JPG,Potato late blight,Potato late blight,1.0
+top error,Tomato___Septoria_leaf_spot/cd2cd0c6-bf72-4bfb-9647-58f5358638d4___Matt.S_CG 6020.JPG,Tomato Septoria leaf spot,Tomato late blight,0.998437
+top error,Tomato___Septoria_leaf_spot/13bc2fc9-24ab-44c5-bf5d-ea0d1a68798f___Matt.S_CG 0980.JPG,Tomato Septoria leaf spot,Tomato bacterial spot,0.996839
+top error,Tomato___Late_blight/f879b7d4-efe4-4b31-8a89-35db50d561c9___RS_Late.B 4897.JPG,Tomato late blight,Tomato early blight,0.995453

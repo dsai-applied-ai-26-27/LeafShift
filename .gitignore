@@ -1,15 +1,3 @@
-# Local datasets (images are never committed)
-data/PlantVillage-Dataset/
-data/PlantDoc-Dataset/
-data/PlantDoc-Dataset-clone/
-data/leafmaps/
-data/Tomato-leaf-diseases/
-data/label_review_batch1/
-data/raw/
-data/plantdoc-source.zip
-data/*.zip
-data/processed/*.json
-
 # Python / notebook checkpoints
 __pycache__/
 *.py[cod]
@@ -18,12 +6,18 @@ __pycache__/
 venv/
 .env
 .DS_Store
-.wagents/
-
 *.bak
+.wagents/
+*.zip
 
-# Local outputs
-outputs/
+# Local datasets (/data)
+data/*/
+!data/processed
+data/processed/*.json
 
-models/
+# Local outputs (/output)
+output/*/*.json
+
+# Local models (/models)
 *.pth
+models/*.json

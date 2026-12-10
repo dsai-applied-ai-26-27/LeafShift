@@ -5,7 +5,7 @@
 | Name | Tomato leaf diseases (Mendeley Data, version 1) |
 | Link | https://data.mendeley.com/datasets/93h9p62kg4/1 (DOI 10.17632/93h9p62kg4.1) |
 | License | CC BY 4.0; course use is allowed with attribution |
-| Size | The version 1 archive holds 2,627 JPEG files in 10 labelled folders, and all of them open. The dataset page lists 2,659 images, including 32 uncategorized images that are not in the archive |
+| Size | The version 1 archive holds 2,627 JPEG files in 10 labeled folders, and all of them open. The dataset page lists 2,659 images, including 32 uncategorized images that are not in the archive |
 | Target | The class, given by the folder name |
 | Role in LeafShift | Fallback field test set if PlantDoc proves unusable |
 
@@ -41,4 +41,4 @@ Photos of tomato leaves; no personal, confidential or restricted data.
 
 ## Why it is a viable fallback
 
-The photos were taken in the field with a smartphone, separately from PlantVillage, and the licence allows course use. If PlantDoc is judged unusable, the field evaluation would shrink to these five tomato classes.
+The photos were taken in the field with a smartphone, separately from PlantVillage, and the license allows course use. If PlantDoc is judged unusable, the field evaluation would shrink to these five tomato classes.

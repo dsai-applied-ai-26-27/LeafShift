@@ -38,7 +38,7 @@ The rule: if the copies of one source photo carry different labels, every copy i
 - **Totals:** 73 duplicate images and 25 non-photographs are excluded, 98 in total. The retained manifest holds 868 images: 966 - 73 - 25.
 - **Reviewed records:** every decision is in `data/processed/04_plantdoc_cleaning_log.csv` with its reason and reviewer. The log has 117 decision rows over 116 unique images because the representative of `PD-010` has both a duplicate-stage decision (retain) and a non-photo-stage decision (exclude). The final manifest applies the later decision.
 
-**Non-photographs (applied 2026-11-29).** The 25 images are presentation slides, title cards, covers with title text, one labelled figure grid and one botanical drawing. All 25 were viewed and excluded under one rule: slides, title cards, covers with title text, figure grids and drawings are not field photographs. Three of them (`NP-001`, `NP-004`, `NP-010`) are real leaf photos with a large title banner; they follow the same rule. Exclusions per class: tomato Septoria 7, tomato early blight 3, tomato bacterial spot 4, tomato yellow leaf curl virus 4, tomato leaf mold 3, tomato healthy 1, tomato mosaic virus 1, potato early blight 1, potato late blight 1, tomato late blight 0. Nineteen were in the original train folder and 6 in the test folder. Every exclusion is in `data/processed/04_plantdoc_nonphoto_candidates.csv` and in the cleaning log under `NP-001` to `NP-025`.
+**Non-photographs (applied 2026-11-29).** The 25 images are presentation slides, title cards, covers with title text, one labeled figure grid and one botanical drawing. All 25 were viewed and excluded under one rule: slides, title cards, covers with title text, figure grids and drawings are not field photographs. Three of them (`NP-001`, `NP-004`, `NP-010`) are real leaf photos with a large title banner; they follow the same rule. Exclusions per class: tomato Septoria 7, tomato early blight 3, tomato bacterial spot 4, tomato yellow leaf curl virus 4, tomato leaf mold 3, tomato healthy 1, tomato mosaic virus 1, potato early blight 1, potato late blight 1, tomato late blight 0. Nineteen were in the original train folder and 6 in the test folder. Every exclusion is in `data/processed/04_plantdoc_nonphoto_candidates.csv` and in the cleaning log under `NP-001` to `NP-025`.
 
 **Open issue: near-duplicates the rule missed.** The perceptual-hash rule (distance 4 or less) can miss copies that were cropped, rescaled or watermarked. A later check, not a systematic search, found 6 more pairs at distances 6 to 14 (5 confirmed by eye as the same source photo, 1 likely). They are listed in `data/processed/04_plantdoc_missed_duplicate_candidates.csv` and are still in the manifest and in the counts. Under the documented rule, 4 pairs would lose both copies (conflicting labels) and 2 would lose one copy. If all 6 are confirmed and resolved, the manifest falls from 868 to 858 images (10 images). Other missed pairs may exist. This is unresolved.
 
@@ -50,7 +50,7 @@ All 373 PlantVillage tomato mosaic virus images belong to one capture series, so
 
 ## PlantDoc label-review plan
 
-The duplicate and non-photo cleaning does not confirm any diagnosis. The label review is the next step and is specified here so the method is fixed before it starts.
+The duplicate and non-photo cleaning does not confirm any diagnosis. The label review is the next step and is specified here so the method is fixed before it starts. Status at 10 December 2026: batch 1 (50 photos) is reviewed and adjudicated, with agreement 84.0 percent and kappa 0.6721 before adjudication. The remaining photos toward the planned 200 stay open.
 
 - **Sample:** 200 of the 868 retained images, stratified by class and by original split, with at least 10 images per shared class overall and every available image in any split stratum smaller than 10. This is about 23% of the cleaned set and gives every class a usable per-class estimate.
 - **Reviewers:** two team members review independently: Armin Memisevic and Muhammed Pasic. Emin Hadziabdic prepares the random sample, removes the original labels from the review sheet, and adjudicates disagreements after both reviewers have recorded their independent decisions.
@@ -80,12 +80,12 @@ The remaining 4,306 images have no verified individual leaf ID. Of those, 4,304 
 
 ## Source revisions
 
-- PlantVillage colour images: https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a
+- PlantVillage color images: https://github.com/spMohanty/PlantVillage-Dataset/tree/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a
 - PlantDoc: https://github.com/pratikkayal/PlantDoc-Dataset/tree/5467f6012d78d1c446145d5f582da6096f852ae8
 - Published PlantVillage leaf maps: https://github.com/salathegroup/plantvillage_deeplearning_paper_dataset/tree/97664b03183427f3190489764e5f1c2929cd25ac/leaf_grouping/filtered_leafmaps
 
 ## Backup dataset verification
 
-The version 1 download of [Tomato leaf diseases](https://data.mendeley.com/datasets/93h9p62kg4/1) contains 2,627 JPEG files in 10 folders. All decoded successfully. The publisher's description also lists 32 uncategorized images that are absent from the downloaded archive. `data/processed/05_backup_dataset_counts.csv` records the verified per-folder counts. The five matching classes total 915 images. The 394 images labelled Tomato Leaf Curl Virus are outside the fallback because the label does not establish a match with Tomato Yellow Leaf Curl Virus.
+The version 1 download of [Tomato leaf diseases](https://data.mendeley.com/datasets/93h9p62kg4/1) contains 2,627 JPEG files in 10 folders. All decoded successfully. The publisher's description also lists 32 uncategorized images that are absent from the downloaded archive. `data/processed/05_backup_dataset_counts.csv` records the verified per-folder counts. The five matching classes total 915 images. The 394 images labeled Tomato Leaf Curl Virus are outside the fallback because the label does not establish a match with Tomato Yellow Leaf Curl Virus.
 
 Version 1 archive SHA-256: `9d45c4063f796ce85afe312028c40ea9f2f5efc5f14fd33c52d5bbaee430c2cf`
