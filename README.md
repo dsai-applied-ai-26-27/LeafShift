@@ -1,6 +1,6 @@
 <div align="center">
 
-![LeafShift banner](assets/leafshift_banner.png)
+<img src="assets/leafshift_banner.png" alt="LeafShift banner" width="520">
 
 # LeafShift
 
@@ -12,6 +12,9 @@ Python • Jupyter • Reproducible data pipeline
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Status](https://img.shields.io/badge/Status-CNN%20validation%20complete-2f6b3c)
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-leafshift--prototype.onrender.com-2f6b3c?logo=render&logoColor=white)](https://leafshift-prototype.onrender.com)
+[![Prototype code](https://img.shields.io/badge/Prototype%20code-arminn2206%2Fleafshift--prototype-181717?logo=github)](https://github.com/arminn2206/leafshift-prototype)
 
 </div>
 
@@ -28,11 +31,34 @@ On the frozen lab validation split, the majority-class baseline scored macro-F1 
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
+- [Live prototype](#-live-prototype)
 - [Datasets](#-datasets)
 - [Data quality](#-data-quality)
 - [Results](#-results)
 - [Team](#-team)
+- [AI use](#-ai-use)
 - [License](#-license)
+
+---
+
+## 📱 Live prototype
+
+<div align="center">
+
+![LeafShift prototype in light and dark mode](assets/prototype/leafshift_showcase.gif)
+
+**[Open the app](https://leafshift-prototype.onrender.com)** · **[Prototype code](https://github.com/arminn2206/leafshift-prototype)**
+
+</div>
+
+Take or upload a photo of one tomato or potato leaf. The app runs both trained ResNet18 models from [`models/`](models/), colour or segmented (automatic background removal with GrabCut). It shows the top 5 classes, flags results below the frozen confidence thresholds as uncertain, and draws a Grad-CAM heatmap of where the model looked.
+
+![How the prototype works](assets/prototype/leafshift_gallery.png)
+
+- **Same model, same rules.** Same checkpoints, class list, photo preparation (Resize 256, CenterCrop 224) and thresholds as the notebooks. Grad-CAM matches [`src/12_gradcam_eval.py`](src/12_gradcam_eval.py).
+- **Automatic updates.** [`.github/workflows/export-onnx.yml`](.github/workflows/export-onnx.yml) converts every new checkpoint in `models/` to ONNX with [`src/13_export_onnx.py`](src/13_export_onnx.py), publishes it to the `onnx-latest` release and redeploys the app.
+- **Hosting.** Free Render tier. The app sleeps after 15 minutes without visitors, so the first request can take about a minute.
+- **Limits.** Research prototype, laboratory-trained model, not a diagnosis. The model only knows the ten classes, so any photo (even a non-leaf) gets one of them; the uncertain flag is the only safeguard.
 
 ---
 
@@ -91,6 +117,10 @@ The final set has 17,066 lab photos and 868 field photos. On the frozen validati
 - **Emin Hadziabdic**, Data and Evaluation lead
 - **Armin Memisevic**, ML and Prototyping lead
 - **Muhammed Pasic**, Problem and Project lead
+
+## 🤖 AI use
+
+The prototype app (screen, backend, ONNX export and GitHub Action) was written with help from Claude (Anthropic's AI assistant) and checked against the team's PyTorch models.
 
 ## 📄 License
 
