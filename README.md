@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="assets/leafshift_banner.png" alt="LeafShift banner" width="520">
+![LeafShift prototype in light and dark mode](assets/prototype/leafshift_showcase.gif)
 
 # LeafShift
 
 **Tomato and potato leaf disease recognition from a leaf photo.**
+
+**[▶ Try the live app](https://leafshift-prototype.onrender.com)** · **[Prototype code](https://github.com/arminn2206/leafshift-prototype)**
+
+![How the prototype works](assets/prototype/leafshift_gallery.png)
 
 Python • Jupyter • Reproducible data pipeline
 
@@ -12,9 +16,6 @@ Python • Jupyter • Reproducible data pipeline
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Status](https://img.shields.io/badge/Status-CNN%20validation%20complete-2f6b3c)
-
-[![Live demo](https://img.shields.io/badge/Live%20demo-leafshift--prototype.onrender.com-2f6b3c?logo=render&logoColor=white)](https://leafshift-prototype.onrender.com)
-[![Prototype code](https://img.shields.io/badge/Prototype%20code-arminn2206%2Fleafshift--prototype-181717?logo=github)](https://github.com/arminn2206/leafshift-prototype)
 
 </div>
 
@@ -43,17 +44,9 @@ On the frozen lab validation split, the majority-class baseline scored macro-F1 
 
 ## 📱 Live prototype
 
-<div align="center">
-
-![LeafShift prototype in light and dark mode](assets/prototype/leafshift_showcase.gif)
-
-**[Open the app](https://leafshift-prototype.onrender.com)** · **[Prototype code](https://github.com/arminn2206/leafshift-prototype)**
-
-</div>
+The app shown at the top of this page is live at **https://leafshift-prototype.onrender.com**, and its code (screen, backend, Docker setup) is in a separate repository, **[arminn2206/leafshift-prototype](https://github.com/arminn2206/leafshift-prototype)**. The models, data checks and results stay in this repository.
 
 Take or upload a photo of one tomato or potato leaf. The app runs both trained ResNet18 models from [`models/`](models/), colour or segmented (automatic background removal with GrabCut). It shows the top 5 classes, flags results below the frozen confidence thresholds as uncertain, and draws a Grad-CAM heatmap of where the model looked.
-
-![How the prototype works](assets/prototype/leafshift_gallery.png)
 
 - **Same model, same rules.** Same checkpoints, class list, photo preparation (Resize 256, CenterCrop 224) and thresholds as the notebooks. Grad-CAM matches [`src/12_gradcam_eval.py`](src/12_gradcam_eval.py).
 - **Automatic updates.** [`.github/workflows/export-onnx.yml`](.github/workflows/export-onnx.yml) converts every new checkpoint in `models/` to ONNX with [`src/13_export_onnx.py`](src/13_export_onnx.py), publishes it to the `onnx-latest` release and redeploys the app.
