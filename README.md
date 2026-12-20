@@ -114,7 +114,13 @@ The final set has 17,066 lab photos and 868 field photos. On the frozen validati
 
 ## 🤖 AI use
 
-The prototype app (screen, backend, ONNX export and GitHub Action) was written with help from Claude (Anthropic's AI assistant) and checked against the team's PyTorch models.
+Claude (Anthropic's AI assistant) was used in parts of this project:
+
+- **Planning and writing:** drafting the Week 3 team canvas, the literature matrix, the background-vs-label-noise note, the Week 7 four-answer sheet and the class mapping, and checking dataset counts, sources and duplicate checks.
+- **Label review:** proposing label decisions for the first PlantDoc review batch. A team member checked every proposal against the images.
+- **Prototype:** writing the app (screen and backend), the ONNX export script, the GitHub Action and the Grad-CAM export.
+
+All AI output was checked against the data, the cited papers and the team's PyTorch models before it was used.
 
 ## 📄 License
 
