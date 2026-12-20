@@ -1,16 +1,12 @@
 <div align="center">
 
-![LeafShift prototype in light and dark mode](assets/prototype/leafshift_showcase.gif)
-
-<img src="assets/leafshift_banner.png" alt="LeafShift" width="260">
+<img src="assets/leafshift_banner.png" alt="LeafShift" width="520">
 
 **Tomato and potato leaf disease recognition from a leaf photo.**
 
-**[▶ Try the live app](https://leafshift-prototype.onrender.com)** · **[Prototype code](https://github.com/arminn2206/leafshift-prototype)**
-
-![How the prototype works](assets/prototype/leafshift_gallery.png)
-
 Python • Jupyter • Reproducible data pipeline
+
+[Try the live app](https://leafshift-prototype.onrender.com) • [Prototype Repository](https://github.com/arminn2206/leafshift-prototype)
 
 ![Python](https://img.shields.io/badge/Python-3.14-blue?logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)
@@ -18,8 +14,6 @@ Python • Jupyter • Reproducible data pipeline
 ![Status](https://img.shields.io/badge/Status-CNN%20validation%20complete-2f6b3c)
 
 </div>
-
----
 
 ## 🔍 Overview
 
@@ -32,29 +26,13 @@ On the frozen lab validation split, the majority-class baseline scored macro-F1 
 ## 📋 Table of Contents
 
 - [Overview](#-overview)
-- [Live prototype](#-live-prototype)
 - [Datasets](#-datasets)
 - [Data quality](#-data-quality)
 - [Results](#-results)
+- [Live prototype](#-live-prototype)
 - [Team](#-team)
-- [AI use](#-ai-use)
 - [License](#-license)
 
----
-
-## 📱 Live prototype
-
-The app shown at the top of this page is live at **https://leafshift-prototype.onrender.com**, and its code (screen, backend, Docker setup) is in a separate repository, **[arminn2206/leafshift-prototype](https://github.com/arminn2206/leafshift-prototype)**. The models, data checks and results stay in this repository.
-
-Take or upload a photo of one tomato or potato leaf. The app runs both trained ResNet18 models from [`models/`](models/), colour or segmented (automatic background removal with GrabCut). It shows the top 5 classes, flags results below the frozen confidence thresholds as uncertain, and draws a Grad-CAM heatmap of where the model looked.
-
-- **Same model, same rules.** Same checkpoints, class list, photo preparation (Resize 256, CenterCrop 224) and thresholds as the notebooks. Grad-CAM matches [`src/12_gradcam_eval.py`](src/12_gradcam_eval.py).
-- **Automatic updates.** [`.github/workflows/export-onnx.yml`](.github/workflows/export-onnx.yml) converts every new checkpoint in `models/` to ONNX with [`src/13_export_onnx.py`](src/13_export_onnx.py), publishes it to the `onnx-latest` release and redeploys the app.
-- **Hosting.** Free Render tier. The app sleeps after 15 minutes without visitors, so the first request can take about a minute.
-- **Showcase files.** All in [`assets/prototype/`](assets/prototype/): [GIF](assets/prototype/leafshift_showcase.gif), [video (MP4)](assets/prototype/leafshift_showcase.mp4), [light/dark split image](assets/prototype/leafshift_showcase_split.png) and [gallery](assets/prototype/leafshift_gallery.png), made from screenshots of the live app.
-- **Limits.** Research prototype, laboratory-trained model, not a diagnosis. The model only knows the ten classes, so any photo (even a non-leaf) gets one of them; the uncertain flag is the only safeguard.
-
----
 
 ## 📦 Datasets
 
@@ -106,21 +84,31 @@ The full decisions are in the CSV files in [`data/processed/`](data/processed/).
 
 The final set has 17,066 lab photos and 868 field photos. On the frozen validation split (13,734 train, 3,332 validation, seed 42), the majority-class baseline scored macro-F1 0.0541 and the linear SVM baseline scored 0.7263. The two ResNet18 CNNs scored 0.9884 (color) and 0.9706 (segmented) on validation in executed notebooks, with 30 and 79 errors out of 3,332 photos. Both beat the baseline by the project win rule (difference intervals exclude 0). The color-minus-segmented difference is 0.0178 with a leaf-group interval of [0.0105, 0.0258] for this checkpoint pair, while an earlier script pair showed no significant difference, so the gap is run-dependent and no winner is declared from validation alone. Grad-CAM diagnostics and frozen abstention thresholds (color 0.999750, segmented 0.998127) are saved with the outputs. The one-time closed field score (71 photos) is still to come. We do not use test labels to pick a model or a setting. Six possible duplicate pairs stay in the set, stated in the Week 9 response.
 
+## 📱 Live prototype
+
+<div align="center">
+  <img src="assets/prototype/leafshift_showcase.gif" alt="LeafShift prototype in light and dark mode" width="920">
+</div>
+
+The app shown at the top of this page is live at **https://leafshift-prototype.onrender.com**, and its code (screen, backend, Docker setup) is in a separate repository, **[arminn2206/leafshift-prototype](https://github.com/arminn2206/leafshift-prototype)**. The models, data checks and results stay in this repository.
+
+Take or upload a photo of one tomato or potato leaf. The app runs both trained ResNet18 models from [`models/`](models/), colour or segmented (automatic background removal with GrabCut). It shows the top 5 classes, flags results below the frozen confidence thresholds as uncertain, and draws a Grad-CAM heatmap of where the model looked.
+
+- **Same model, same rules.** Same checkpoints, class list, photo preparation (Resize 256, CenterCrop 224) and thresholds as the notebooks. Grad-CAM matches [`src/12_gradcam_eval.py`](src/12_gradcam_eval.py).
+- **Automatic updates.** [`.github/workflows/export-onnx.yml`](.github/workflows/export-onnx.yml) converts every new checkpoint in `models/` to ONNX with [`src/13_export_onnx.py`](src/13_export_onnx.py), publishes it to the `onnx-latest` release and redeploys the app.
+- **Hosting.** Free Render tier. The app sleeps after 15 minutes without visitors, so the first request can take about a minute.
+- **Showcase files.** All in [`assets/prototype/`](assets/prototype/): [GIF](assets/prototype/leafshift_showcase.gif), [video (MP4)](assets/prototype/leafshift_showcase.mp4), [light/dark split image](assets/prototype/leafshift_showcase_split.png) and [gallery](assets/prototype/leafshift_gallery.png), made from screenshots of the live app.
+- **Limits.** Research prototype, laboratory-trained model, not a diagnosis. The model only knows the ten classes, so any photo (even a non-leaf) gets one of them; the uncertain flag is the only safeguard.
+
+<div align="center">
+  <img src="assets/prototype/leafshift_gallery.png" alt="How the prototype works" width="920">
+</div>
+
 ## 👥 Team
 
 - **Emin Hadziabdic**, Data and Evaluation lead
 - **Armin Memisevic**, ML and Prototyping lead
 - **Muhammed Pasic**, Problem and Project lead
-
-## 🤖 AI use
-
-Claude (Anthropic's AI assistant) was used in parts of this project:
-
-- **Planning and writing:** drafting the Week 3 team canvas, the literature matrix, the background-vs-label-noise note, the Week 7 four-answer sheet and the class mapping, and checking dataset counts, sources and duplicate checks.
-- **Label review:** proposing label decisions for the first PlantDoc review batch. A team member checked every proposal against the images.
-- **Prototype:** writing the app (screen and backend), the ONNX export script, the GitHub Action and the Grad-CAM export.
-
-All AI output was checked against the data, the cited papers and the team's PyTorch models before it was used.
 
 ## 📄 License
 
