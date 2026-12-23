@@ -20,4 +20,6 @@ output/*/*.json
 
 # Local models (/models)
 *.pth
+!models/resnet18_colour_best.pth
+!models/resnet18_segmented_best.pth
 models/*.json

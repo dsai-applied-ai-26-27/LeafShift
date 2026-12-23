@@ -1,0 +1,47 @@
+name: Export ONNX models
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "models/resnet18_colour_best.pth"
+      - "models/resnet18_segmented_best.pth"
+      - "src/13_export_onnx.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install CPU PyTorch and ONNX tools
+        run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install onnx onnxruntime numpy
+
+      - name: Convert and check
+        run: python src/13_export_onnx.py
+
+      - name: Publish to the onnx-latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view onnx-latest >/dev/null 2>&1 || \
+            gh release create onnx-latest --title "ONNX models (latest)" \
+              --notes "Built automatically from models/*.pth by export-onnx.yml. Do not edit by hand."
+          gh release upload onnx-latest models/onnx/resnet18_colour_best.onnx \
+            models/onnx/resnet18_segmented_best.onnx --clobber
+
+      - name: Redeploy the app on Render (optional)
+        env:
+          HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
+        run: |
+          if [ -n "$HOOK" ]; then curl -fsS -X POST "$HOOK" && echo "Render redeploy triggered"; else echo "No RENDER_DEPLOY_HOOK secret set, skipping"; fi
